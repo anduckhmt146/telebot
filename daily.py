@@ -1,4 +1,4 @@
-"""Send daily_message.txt plus a random image. Scheduled by render.yaml."""
+"""Send daily_message.txt plus a random image. Scheduled by server.py."""
 import asyncio
 import io
 import sys

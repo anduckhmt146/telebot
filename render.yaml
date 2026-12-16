@@ -1,11 +1,11 @@
 services:
-  - type: cron
+  - type: web
     name: telebot-daily
     runtime: python
-    plan: 0.5c-512mb
-    schedule: "0 0 * * *" # UTC, which is 07:00 GMT+7
+    plan: free
     buildCommand: pip install -r requirements.txt
-    startCommand: python daily.py
+    startCommand: python server.py
+    healthCheckPath: /
     envVars:
       - key: BOT_TOKEN
         sync: false # entered in the Render dashboard
