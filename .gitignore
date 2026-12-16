@@ -1,0 +1,5 @@
+.env
+.venv/
+__pycache__/
+.last_sent
+daily.log
